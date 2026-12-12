@@ -25,19 +25,19 @@
 
 ## Preview
 
-### 1. Hero & Autoplaying Showreel
+### 1. Hero & Auto-Scrolling `Selected Works` Carousel
 
-<img src="docs/previews/desktop-hero.png" alt="Desktop Hero and Autoplaying Showreel" width="100%" />
+<img src="docs/previews/desktop-hero.png" alt="Desktop Hero and Selected Works Carousel" width="100%" />
 
-Centered `Cabinet Grotesk` editorial hierarchy pairs with a floating 2-layer magnetic cobalt-glow navbar (where cursor tracking drives the dark pill's radial highlight while keeping nav text stationary) and a theme-matched Discord copy pill. Below it, an autoplaying `16:9` widescreen showreel sits over a masked cobalt silk-wave backdrop blended with `mix-blend-multiply`, scroll parallax, and a single `Watch full edit →` trigger.
+Centered `Cabinet Grotesk` editorial hierarchy pairs with a floating 2-layer magnetic cobalt-glow navbar (where cursor tracking drives the dark pill's radial highlight while keeping nav text stationary) and a theme-matched Discord copy pill. Directly below the subtext, a seamless infinite GPU-composited `Selected Works` `9:16` reel carousel glides over the masked cobalt silk-wave backdrop (`mix-blend-multiply` with scroll parallax), pausing cleanly on hover with silent H.264 preview playback and fading into both viewport edges through an alpha mask plus 2-tier progressive optical blur (`3px` → `10px`).
 
 <br />
 
-### 2. Selected Works & Category Reel Grid
+### 2. `All Work` & Categorized 42-Video Reel Archive
 
-<img src="docs/previews/desktop-work.png" alt="Selected Works 4-Column 9:16 Reel Grid" width="100%" />
+<img src="docs/previews/desktop-work.png" alt="All Work 4-Column Categorized Reel Grid" width="100%" />
 
-Defaults to an 8-item `Selected Works` curation while supporting instant category filtering across all 42 Drive edits (`Ads`, `Gaming`, `Commentary`, `Podcasts`, `AI Reels`, `Bodycam`, and `Long Form`), rendering reels at native `9:16` proportions without cropping (and `col-span-2` `16:9` framing for widescreen cuts). Cards reveal lightweight silent H.264 hover loops (`preload="metadata"` on flagship cuts, `"none"` on archive tabs) and open a `ResizeObserver` virtual-scaled (`450×800`) lightbox engineered to prevent Google Drive `/preview` pillarboxing at any zoom level.
+Presents the full 42-video categorized Google Drive archive across `All`, `Ads`, `Gaming`, `Commentary`, `Podcasts`, `AI Reels`, `Bodycam`, and `Long Form` (including native `col-span-2` `16:9` widescreen cuts alongside `9:16` reels). Shows 12 cards initially under `All` with an expandable `"Show all 42 edits"` toggle, lazy-loaded `.webp` stills paired with `preload="none"` silent hover loops, and a `ResizeObserver` virtual-scaled (`450×800`) lightbox engineered to prevent Google Drive `/preview` pillarboxing at any zoom level.
 
 <br />
 
@@ -70,8 +70,8 @@ Reflows cleanly into a 2-column vertical reel layout with horizontally scrollabl
 ## Key Engineering & UI Highlights
 
 - **2-Layer Glowing Magnetic Navigation:** Stationary label typography paired with a Framer Motion `layoutId` spring hover capsule, pointer-tracking cobalt radial lighting (`--mx`/`--my`), `<LayoutGroup>` shared transitions, and cancelable eased scroll routing (`smoothScrollToSection`) with an IntersectionObserver lock window.
-- **Silk Hero Canvas & End-Slate Footer:** Composited cobalt silk-wave backdrop with `mix-blend-multiply`, CSS `mask-image` edge feathering, and `useScroll` parallax paired with a floating `rounded-[28px]` `#0D1017` footer card and scroll-linked ambient glow.
-- **Adaptive `9:16` / `16:9` Video Architecture:** Autoplaying `16:9` hero showreel paired with an 8-item flagship showcase and full 42-video categorized Google Drive archive, silent `yuv420p` H.264 hover loops (`preload="metadata"` / `"none"`), and a `ResizeObserver`-scaled `450×800` virtual iframe wrapper for artifact-free Drive embeds.
+- **Silk Hero Backdrop & End-Slate Footer:** Composited cobalt silk-wave backdrop with `mix-blend-multiply`, CSS `mask-image` edge feathering, and `useScroll` parallax paired with a floating `rounded-[28px]` `#0D1017` footer card and scroll-linked ambient glow.
+- **Infinite Reel Carousel & Expandable `All Work` Archive:** GPU-accelerated infinite `9:16` `Selected Works` marquee (`42s` CSS keyframes with hover pause, multi-stop alpha mask, and 2-tier progressive optical blur edge overlays) paired with the 42-video `All Work` filterable grid (`lazy` thumbnails, `preload="none"` archive hover loops), plus a `ResizeObserver`-scaled `450×800` virtual iframe wrapper for artifact-free Drive embeds.
 - **Automated Media Curation Pipeline:** Local Python, `gdown`, `FFmpeg`, and Gemini API tooling built to probe, score, and extract `.webp` stills and browser-universal hover previews from raw Google Drive folders.
 - **Production Hygiene & Delivery:** Zero runtime API keys, strict case-sensitive Linux asset verification, immutable static asset cache headers for Vercel deployment, `< 500 KB` JS bundle, and an isolated client handoff zip workflow.
 
