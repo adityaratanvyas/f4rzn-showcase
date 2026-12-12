@@ -15,7 +15,7 @@
   </p>
 
   <p>
-    <a href="https://your-preview-url.vercel.app"><strong>Live Preview ↗</strong></a>
+    <a href="https://f4rzn.vercel.app/"><strong>Live Preview ↗</strong></a>
   </p>
 </div>
 
@@ -88,7 +88,7 @@ Reflows cleanly into a 2-column vertical reel layout with horizontally scrollabl
 
 ## Work With Me
 
-Available for select creator, studio, and agency portfolio builds as well as interactive frontend engineering. Explore more work on [GitHub (@adityaratanvyas)](https://github.com/adityaratanvyas) or reach out via `[your preferred contact link]`.
+Available for select creator, studio, and agency portfolio builds as well as interactive frontend engineering. Explore more work on [GitHub (@adityaratanvyas)](https://github.com/adityaratanvyas) or reach out via [adityaratanvyas.vercel.app](https://adityaratanvyas.vercel.app/).
 
 ---
 
