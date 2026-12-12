@@ -33,15 +33,23 @@ Centered `Cabinet Grotesk` editorial hierarchy pairs with a floating 2-layer mag
 
 <br />
 
-### 2. `All Work` & Categorized 42-Video Reel Archive
+### 2. `All Work` & Categorized Reel Archive
 
 <img src="docs/previews/desktop-work.png" alt="All Work 4-Column Categorized Reel Grid" width="100%" />
 
-Presents the full 42-video categorized Google Drive archive across `All`, `Ads`, `Gaming`, `Commentary`, `Podcasts`, `AI Reels`, `Bodycam`, and `Long Form` (including native `col-span-2` `16:9` widescreen cuts alongside `9:16` reels). Shows 12 cards initially under `All` with an expandable `"Show all 42 edits"` toggle, lazy-loaded `.webp` stills paired with `preload="none"` silent hover loops, and a `ResizeObserver` virtual-scaled (`450×800`) lightbox engineered to prevent Google Drive `/preview` pillarboxing at any zoom level.
+Presents the categorized Google Drive archive across `All`, `Ads`, `Gaming`, `Commentary`, `Podcasts`, `AI Reels`, `Bodycam`, and `Long Form` (including native `col-span-2` `16:9` widescreen cuts alongside `9:16` reels). Under `All`, cross-folder duplicates are collapsed into 40 unique edits and Hero `Selected Works` reels are placed after fresh cuts—showing 12 unseen reels initially with an expandable `"Show all 40 edits"` toggle, lazy-loaded `.webp` stills, `preload="none"` hover loops, and a `ResizeObserver` virtual-scaled (`450×800`) Drive lightbox.
 
 <br />
 
-### 3. Client Credits Ledger
+### 3. Editorial Proof Band
+
+<img src="docs/previews/desktop-proof.png" alt="Minimal Hairline Editorial Proof Band" width="100%" />
+
+A clean hairline-bounded two-column Swiss editorial band (`Generated over 600M+ Views` · `Worked with 30+ Brands & Creators`) rendered in `Cabinet Grotesk` tabular numerals with studio-cobalt `#2E5BFF` `+` accents and viewport-triggered `EASE_OUT_EXPO` count-up motion—delivering clear social proof with zero SaaS card boxes or visual clutter.
+
+<br />
+
+### 4. Client Credits Ledger
 
 <img src="docs/previews/desktop-clients.png" alt="Swiss-Editorial Client Credits Ledger" width="100%" />
 
@@ -49,7 +57,7 @@ Full-width Swiss-editorial roster (`Neotastic Gaming`, `Imbaconedits`, `Cestista
 
 <br />
 
-### 4. Dark End-Slate Footer & Instant Contact
+### 5. Dark End-Slate Footer & Instant Contact
 
 <img src="docs/previews/desktop-footer.png" alt="Floating Dark End-Slate Footer and Discord Copy Bar" width="100%" />
 
@@ -57,7 +65,7 @@ Anchored by a floating `#0D1017` dark architectural end-slate card (`rounded-[28
 
 <br />
 
-### 5. Mobile Experience (`390px`)
+### 6. Mobile Experience (`390px`)
 
 <div align="center">
   <img src="docs/previews/mobile-view.png" alt="Mobile Viewport and Bottom Floating Pill Navigation" width="340" />
@@ -71,7 +79,8 @@ Reflows cleanly into a 2-column vertical reel layout with horizontally scrollabl
 
 - **2-Layer Glowing Magnetic Navigation:** Stationary label typography paired with a Framer Motion `layoutId` spring hover capsule, pointer-tracking cobalt radial lighting (`--mx`/`--my`), `<LayoutGroup>` shared transitions, and cancelable eased scroll routing (`smoothScrollToSection`) with an IntersectionObserver lock window.
 - **Silk Hero Backdrop & End-Slate Footer:** Composited cobalt silk-wave backdrop with `mix-blend-multiply`, CSS `mask-image` edge feathering, and `useScroll` parallax paired with a floating `rounded-[28px]` `#0D1017` footer card and scroll-linked ambient glow.
-- **Infinite Reel Carousel & Expandable `All Work` Archive:** GPU-accelerated infinite `9:16` `Selected Works` marquee (`42s` CSS keyframes with hover pause, multi-stop alpha mask, and 2-tier progressive optical blur edge overlays) paired with the 42-video `All Work` filterable grid (`lazy` thumbnails, `preload="none"` archive hover loops), plus a `ResizeObserver`-scaled `450×800` virtual iframe wrapper for artifact-free Drive embeds.
+- **Infinite Reel Carousel & Expandable `All Work` Archive:** GPU-accelerated infinite `9:16` `Selected Works` marquee (`42s` CSS keyframes with hover pause, multi-stop alpha mask, and 2-tier progressive optical blur edge overlays) paired with the deduplicated 40-video `All Work` grid (`lazy` thumbnails, `preload="none"` archive hover loops, non-Hero clips prioritized first), plus a `ResizeObserver`-scaled `450×800` virtual iframe wrapper for artifact-free Drive embeds.
+- **Viewport-Triggered `tabular-nums` Proof Band:** Hairline-bounded two-column editorial metrics band featuring zero-shift `tabular-nums` `EASE_OUT_EXPO` count-up motion (`0 → 600M+` views, `0 → 30+` brands & creators) cleanly separating Work and Clients.
 - **Automated Media Curation Pipeline:** Local Python, `gdown`, `FFmpeg`, and Gemini API tooling built to probe, score, and extract `.webp` stills and browser-universal hover previews from raw Google Drive folders.
 - **Production Hygiene & Delivery:** Zero runtime API keys, strict case-sensitive Linux asset verification, immutable static asset cache headers for Vercel deployment, `< 500 KB` JS bundle, and an isolated client handoff zip workflow.
 
